@@ -78,3 +78,5 @@ Do the work in this order, so you do not decorate an identity that is still movi
 6. Recheck the four parts whenever the offer, the brand wording or the contact details change.
 
 You do not need a large publishing machine to become citable. You need a site that states who you are, what you do, for whom, and where, in a form a model can quote. Without that base, more content only gives the assistant more text to get wrong.
+
+English site and free AI tools: [romainbailleul.com](https://romainbailleul.com/)

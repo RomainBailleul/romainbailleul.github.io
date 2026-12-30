@@ -27,3 +27,5 @@ What you leave with is not one more handout. It is a short habit, already practi
 The grid is public, under a CC BY 4.0 license, and can be printed with no sign-up. It fits on one sheet. It is only useful if people fill it in, and if you then dare to compare what it has made visible.
 
 I build [in-company AI training days](https://www.romainbailleul.fr/formation-ia) around this exercise, on the team's premises, on real work. The tool is not the subject of the day. The subject is the judgment the team can finally put side by side.
+
+English site and free AI tools: [romainbailleul.com](https://romainbailleul.com/)
